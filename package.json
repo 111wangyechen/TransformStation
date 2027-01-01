@@ -1,0 +1,8 @@
+{
+  "name":"transform-station",
+  "private":true,
+  "repository":{"type":"git","url":"https://github.com/111wangyechen/TransformStation.git"},
+  "type":"module",
+  "engines":{"node":">=24.11"},
+  "scripts":{"start":"node apps/server/main.ts","test":"node --test --test-isolation=none tests/*.test.ts","test:browser":"python tests/browser.py"}
+}

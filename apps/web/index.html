@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="station" content="__TOKEN__"><title>TransformStation · 协作工作台</title><link rel="stylesheet" href="/style.css"></head>
+<body><aside><div class="brand"><svg viewBox="0 0 34 34"><path fill="#80efc7" d="M1 6 12 0l21 11-11 6zM1 15l11-6 10 6-10 6zM12 21l10-6v13l-10 6z"/></svg>TransformStation</div>
+<div class="label">工作空间 <button data-act="new" title="新建工作空间">＋</button></div>
+<select id="project" aria-label="切换工作空间"></select>
+<div class="label">工作台</div><nav></nav><div class="bottom"><i></i><span id="online">正在连接</span><small>LOCAL</small></div></aside>
+<main><header><button id="menu" data-act="menu">☰</button><div id="crumb"></div><div class="push"></div><button data-act="save">＋ 恢复点</button><button data-act="new" class="primary">新建项目</button></header>
+<section id="page"></section></main>
+<dialog><form id="modal"></form></dialog><div id="toast" hidden></div><script type="module" src="/app.js"></script></body></html>
